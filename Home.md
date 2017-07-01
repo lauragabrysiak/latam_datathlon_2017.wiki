@@ -69,7 +69,11 @@ Notamos algunas ocurrencias extrañas con relacion a los departamentos, las cual
 * Bogotá 
 
 ### Exploracion de relación entre indicadores
- * Correlacion negativa entre 'ttdiesti' (Tasa de mortalidad infanctil estimada) y 'pcrparin' (Porcentaje partos institucionales)
+ * Alta correlacion negativa entre 'ttdiesti' (Tasa de mortalidad infanctil estimada) y 'pcrparin' (Porcentaje partos institucionales)
+ * Alta correlacion positiva entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'pcrparin' (Porcentaje partos institucionales)
+ * Alta correlacion negativa entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'ttdiesti'(Tasa de mortalidad infanctil estimada), al igual que entre 'pcrrncpn y 'ttdnesti' (Tasa de mortalidad estimada en menores de 5 años)
+
+
 
 ### Modeling
 * Creating a health score to compare states with each other
