@@ -11,13 +11,13 @@ Empezamos por revisar los archivos de datos que fueron compartidos con nosotros 
 
 ### Pre-procesamiento de Datos
 ### Herramienta
+* R: librerias
+  * ggplot2
+  
 ### Exploracion Inicial:
 **Tamaño de tabla de datos:** (2868, 102)  
-
 **Numero de indicadores de salud:** 19  
-
 **Numero de departamentos unicos:** 36 (contando a Colombia y a Bogota)  
-
 **Numero de municipios unicos:** 1122  
 
 ### Exploracion de columnas:
