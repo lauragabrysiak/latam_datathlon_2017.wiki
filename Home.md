@@ -7,10 +7,21 @@ El objetivo de este proyecto es generar una visualización que transforme los da
 Descripción y documentación del proceso.
 
 ### Adquisición de Datos
-Empezamos por revisar los archivos de datos que fueron compartidos con nosotros por los organizadores del Datathon. Llegamos al sitio web de datos abiertos del gobierno de Colombia, donde pudimos encontrar varios archivos de datos del tema de salud. Usamos la herramienta de datos.gov.co para explorar los datasets, y encontramos que no todos los archivos eran muy informativos. Muchos datasets no tenian informacion por departamento o municipio, lo cual es muy importante para nuestra propuesta. 
+Empezamos por revisar los archivos de datos que fueron compartidos con nosotros por los organizadores del Datathon. Llegamos al sitio web de datos abiertos del gobierno de Colombia, donde pudimos encontrar varios archivos de datos del tema de salud. Usamos la herramienta de datos.gov.co para explorar los datasets, y encontramos que no todos los archivos eran muy informativos. Muchos datasets no tenian informacion por departamento o municipio, lo cual es muy importante para nuestra propuesta. El dataset Indicadores
 
 ### Pre-procesamiento de Datos
-### Herramienta
+### Herramientas
+* R: librerias
+  * sp
+  * RColorBrewer
+  * ggplot2
+  * maptools
+  * scales
+  * readr
+  * data.table
+  * Hmisc
+  * tidyr
+
 ### Exploracion Inicial:
 **Tamaño de tabla de datos:** (2868, 102)  
 
@@ -56,8 +67,8 @@ Decidimos que aunque no existian muchos valores ausentes para 'consecutivo' y la
 ### Exploracion de departamentos
 Notamos algunas ocurrencias extrañas con relacion a los departamentos, las cuales exploramos acontinuacion.
 * Diferencia de nombres: nomdepto
-* Extranjeros
-* Bogotá 
+  * Extranjeros: existia un departamento llamado Extranjeros, en el dataset, el cual no corresponde con un departamento Colombiano actual 
+  * Bogotá 
 
 ### Modeling
 * Creating a health score to compare states with each other
