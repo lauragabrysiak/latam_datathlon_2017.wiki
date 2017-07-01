@@ -1,15 +1,16 @@
 # Bienvenidos al wiki del DATATHON LATAM 2017!
 
 ## Introducción
-El objetivo de este proyecto es generar una visualización que transforme los datos del area de salud a algo que genere conocimientos para líderes y ciudadanos. 
+El objetivo de este proyecto es generar una visualización que transforme los datos del area de salud de Colombia a algo que genere conocimientos para líderes y ciudadanos. Especificamente, buscamos informar sobre las diferencias en salud a traves de los departamentos Colombianos. 
 
 ## Proceso
-Description and documentation of the process
+Descripción y documentación del proceso.
 
 ### Adquisición de Datos
-Empezamos por revisar los archivos de datos que fueron compartidos con nosotros por los organizadores del Datathon. Llegamos al sitio web de datos abiertos del gobierno de Colombia, donde pudimos encontrar varios archivos de datos del tema de salud. Encontramos que no todos los archivos eran muy grandes
+Empezamos por revisar los archivos de datos que fueron compartidos con nosotros por los organizadores del Datathon. Llegamos al sitio web de datos abiertos del gobierno de Colombia, donde pudimos encontrar varios archivos de datos del tema de salud. Usamos la herramienta de datos.gov.co para explorar los datasets, y encontramos que no todos los archivos eran muy informativos. Muchos datasets no tenian informacion por departamento o municipio, lo cual es muy importante para nuestra propuesta. 
 
 ### Pre-procesamiento de Datos
+### Herramienta
 ### Exploracion Inicial:
 **Tamaño de tabla de datos:** (2868, 102)  
 
