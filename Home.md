@@ -23,13 +23,14 @@ Empezamos por revisar los archivos de datos que fueron compartidos con nosotros 
   * tidyr
 
 ### Exploracion Inicial:
-**Tamaño de tabla de datos:** (2868, 102)  
+* **Indicadores de Salud** 
+ * **Tamaño de tabla de datos:** (2868, 102)  
 
-**Numero de indicadores de salud:** 19  
+ * **Numero de indicadores de salud:** 19  
 
-**Numero de departamentos unicos:** 36 (contando a Colombia y a Bogota)  
+ * **Numero de departamentos unicos:** 36 (contando a Colombia y a Bogota)  
 
-**Numero de municipios unicos:** 1122  
+ * **Numero de municipios unicos:** 1122  
 
 ### Exploracion de columnas:
 Notamos que muchas de las columnas tenian valores vacios. Decidimos ignorar las columnas con menos de la mitad de los valores ausentes. Esto nos dejo con las siguientes variables:  
@@ -71,6 +72,7 @@ Notamos algunas ocurrencias extrañas con relacion a los departamentos, las cual
  * Departamento 'Extranjeros': existia un departamento llamado Extranjeros, en el dataset, el cual no corresponde con un departamento Colombiano actual 
  * Bogotá: la capital de Colombia, Bogotá, existia como departamento
 
+* **GIS Data**
 ### Modeling
 * Creating a health score to compare states with each other
 Health expenditure
