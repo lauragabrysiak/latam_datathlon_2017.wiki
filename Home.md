@@ -23,16 +23,14 @@ Empezamos por revisar los archivos de datos que fueron compartidos con nosotros 
   * tidyr
 
 ### Exploracion Inicial:
+
 * **Indicadores de Salud** 
- * **Tamaño de tabla de datos:** (2868, 102)  
+  * **Tamaño de tabla de datos:** (2868, 102)  
+  * **Numero de indicadores de salud:** 19  
+  * **Numero de departamentos unicos:** 36 (contando a Colombia y a Bogota)  
+  * **Numero de municipios unicos:** 1122  
 
- * **Numero de indicadores de salud:** 19  
-
- * **Numero de departamentos unicos:** 36 (contando a Colombia y a Bogota)  
-
- * **Numero de municipios unicos:** 1122  
-
-### Exploracion de columnas:
+#### Exploracion de columnas:
 Notamos que muchas de las columnas tenian valores vacios. Decidimos ignorar las columnas con menos de la mitad de los valores ausentes. Esto nos dejo con las siguientes variables:  
 
        ['consecutivo', 'idindicador', 'nomindicador', 'idunidad', 'nomunidad',
@@ -65,12 +63,12 @@ Al analisar estas variables, las definimos de la siguiente manera:
 
 Decidimos que aunque no existian muchos valores ausentes para 'consecutivo' y las variables de fuente, esas variables no agregaban mucho a nuestro analisis, entonces los sacamos de nuestro dataset. 
 
-### Exploracion de departamentos
+#### Exploracion de departamentos
 Notamos algunas ocurrencias extrañas con relacion a los departamentos, las cuales exploramos acontinuacion.
  * Diferencia de nombres: por el mismo 'iddepto' existian varios 'nomdepto', ya que la forma de escribir el nombre del departamento no estaba estandarizada. 
   * Decidimos estandarizar los nombres de departamento
  * Departamento 'Extranjeros': existia un departamento llamado Extranjeros, en el dataset, el cual no corresponde con un departamento Colombiano actual 
- * Bogotá: la capital de Colombia, Bogotá, existia como departamento
+ * Bogotá: la capital de Colombia, Bogotá, existia como departamento pero en la 
 
 * **GIS Data**
 ### Modeling
