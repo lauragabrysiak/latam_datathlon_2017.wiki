@@ -7,7 +7,7 @@ El objetivo de este proyecto es generar una visualización que transforme los da
 Descripción y documentación del proceso.
 
 ### Adquisición de Datos
-Empezamos por revisar los archivos de datos que fueron compartidos con nosotros por los organizadores del Datathon. Llegamos al sitio web de datos abiertos del gobierno de Colombia, donde pudimos encontrar varios archivos de datos del tema de salud. Usamos la herramienta de datos.gov.co para explorar los datasets, y encontramos que no todos los archivos eran muy informativos. Muchos datasets no tenian informacion por departamento o municipio, lo cual es muy importante para nuestra propuesta. El dataset Indicadores
+Empezamos por revisar los archivos de datos que fueron compartidos con nosotros por los organizadores del Datathon. Llegamos al sitio web de datos abiertos del gobierno de Colombia, donde pudimos encontrar varios archivos de datos del tema de salud. Usamos la herramienta de datos.gov.co para explorar los datasets, y encontramos que no todos los archivos eran muy informativos. Muchos datasets no tenian informacion por departamento o municipio, lo cual es muy importante para nuestra propuesta. El dataset 'Indicadores de Salud' nos parecio ser el mas robusto, asi que decidimos empezar a trabajar con este. 
 
 ### Pre-procesamiento de Datos
 ### Herramientas
@@ -62,13 +62,14 @@ Al analisar estas variables, las definimos de la siguiente manera:
 * fue2009: fuente del valor para el año 2009
 * fue2010: fuente del valor para el año 2010  
 
-Decidimos que aunque no existian muchos valores ausentes para 'consecutivo' y las variables de fuente, esos variable no agregaban mucho a nuestro analisis, entonces los sacamos de nuestro dataset. 
+Decidimos que aunque no existian muchos valores ausentes para 'consecutivo' y las variables de fuente, esas variables no agregaban mucho a nuestro analisis, entonces los sacamos de nuestro dataset. 
 
 ### Exploracion de departamentos
 Notamos algunas ocurrencias extrañas con relacion a los departamentos, las cuales exploramos acontinuacion.
-* Diferencia de nombres: nomdepto
-  * Extranjeros: existia un departamento llamado Extranjeros, en el dataset, el cual no corresponde con un departamento Colombiano actual 
-  * Bogotá 
+ * Diferencia de nombres: por el mismo 'iddepto' existian varios 'nomdepto', ya que la forma de escribir el nombre del departamento no estaba estandarizada. 
+  * Decidimos estandarizar los nombres de departamento
+ * Departamento 'Extranjeros': existia un departamento llamado Extranjeros, en el dataset, el cual no corresponde con un departamento Colombiano actual 
+ * Bogotá: la capital de Colombia, Bogotá, existia como departamento
 
 ### Modeling
 * Creating a health score to compare states with each other
