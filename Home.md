@@ -13,6 +13,13 @@ Empezamos por revisar los archivos de datos que fueron compartidos con nosotros 
 ### Herramienta
 * R: librerias
   * ggplot2
+  * sp #// spatial data
+  * RColorBrewer
+  * maptools
+  * scales
+  * readr
+  * data.table
+  * Hmisc
   
 ### Exploracion Inicial:
 **Tamaño de tabla de datos:** (2868, 102)  
