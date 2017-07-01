@@ -59,6 +59,9 @@ Notamos algunas ocurrencias extrañas con relacion a los departamentos, las cual
 * Extranjeros
 * Bogotá 
 
+### Exploracion de relación entre indicadores
+ * Correlacion negativa entre 'ttdiesti' (Tasa de mortalidad infanctil estimada) y 'pcrparin' (Porcentaje partos institucionales)
+
 ### Modeling
 * Creating a health score to compare states with each other
 Health expenditure
