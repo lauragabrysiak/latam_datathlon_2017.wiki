@@ -1,12 +1,63 @@
-Welcome to the latam_datathlon_2017 wiki!
+# Bienvenidos al wiki del DATATHON LATAM 2017!
 
-## Introduction
-Here comes the introduction
+## Introducción
+El objetivo de este proyecto es generar una visualización que transforme los datos del area de salud a algo que genere conocimientos para líderes y ciudadanos. 
 
-## Process
+## Proceso
 Description and documentation of the process
-### Data Acquisition
-### Data PreProcessing
+
+### Adquisición de Datos
+Empezamos por revisar los archivos de datos que fueron compartidos con nosotros por los organizadores del Datathon. Llegamos al sitio web de datos abiertos del gobierno de Colombia, donde pudimos encontrar varios archivos de datos del tema de salud. Encontramos que no todos los archivos eran muy grandes
+
+### Pre-procesamiento de Datos
+### Exploracion Inicial:
+**Tamaño de tabla de datos:** (2868, 102)  
+
+**Numero de indicadores de salud:** 19  
+
+**Numero de departamentos unicos:** 36 (contando a Colombia y a Bogota)  
+
+**Numero de municipios unicos:** 1122  
+
+### Exploracion de columnas:
+Notamos que muchas de las columnas tenian valores vacios. Decidimos ignorar las columnas con menos de la mitad de los valores ausentes. Esto nos dejo con las siguientes variables:  
+
+       ['consecutivo', 'idindicador', 'nomindicador', 'idunidad', 'nomunidad',
+       'iddepto', 'nomdepto', 'idmpio', 'nommpio', 'yea2005', 'yea2006', 'yea2007',
+       'yea2008', 'yea2009', 'yea2010', 'fue2005', 'fue2006', 'fue2007',
+       'fue2008', 'fue2009', 'fue2010']
+
+Al analisar estas variables, las definimos de la siguiente manera:
+* consecutivo: index
+* idindicador: id del indicador de salud
+* nomindicador: nombre del indicador de salud
+* idunidad: id de la unidad usada para describir al indicador
+* nomunidad: nombre de la unidad usada para describir al indicador
+* iddepto: id del departamento geografico
+* nomdepto: nombre del departamento geografico
+* idmpio: id del municipio geografico
+* nommpio: nombre del municipio geografico
+* yea2005: valor para el año 2005
+* yea2006: valor para el año 2006
+* yea2007: valor para el año 2007
+* yea2008: valor para el año 2008
+* yea2009: valor para el año 2009
+* yea2010: valor para el año 2010
+* fue2005: fuente del valor para el año 2005
+* fue2006: fuente del valor para el año 2006
+* fue2007: fuente del valor para el año 2007
+* fue2008: fuente del valor para el año 2008
+* fue2009: fuente del valor para el año 2009
+* fue2010: fuente del valor para el año 2010  
+
+Decidimos que aunque no existian muchos valores ausentes para 'consecutivo' y las variables de fuente, esos variable no agregaban mucho a nuestro analisis, entonces los sacamos de nuestro dataset. 
+
+### Exploracion de departamentos
+Notamos algunas ocurrencias extrañas con relacion a los departamentos, las cuales exploramos acontinuacion.
+* Diferencia de nombres: nomdepto
+* Extranjeros
+* Bogotá 
+
 ### Modeling
 * Creating a health score to compare states with each other
 Health expenditure
@@ -30,8 +81,11 @@ Health expenditure
       * pbepredg: Prevalencia de desnutrición global
       * pgeembar: Porcentaje de mujeres de 15 a 19 años alguna vez embarazadas (ya son madres o están embarazadas por primera vez)
       * paemetmo: Porcentaje de mujeres con uso actual de métodos mode
+
+
 ### Validation
-### Visualization 
+### visualización 
+
 
 
 
