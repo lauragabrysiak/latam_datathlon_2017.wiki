@@ -134,10 +134,11 @@ Para la visualización, usamos una libreria del ggplot2 combinada con sp, RColor
 
 
 ![Var ttdiesti](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/var1_dep.png)
+![Var ttdiesti](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/mar1_municipalities.png)
 ![Var ctrmormt](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var2_dep.png)
 ![Var pcrparin](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var4_dep.png)
 ![Var rtrmorpu](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var5_dep.png)
-![Var pcrperca](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var9_dep.png)
+![Var pcrperca](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/var9_dep.png)
 ![Var ttdnesti](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var13_dep.png)
 ![Var pcrrncpn](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var15_dep.png)
 ![Var cgrnacim](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var16_dep.png)
