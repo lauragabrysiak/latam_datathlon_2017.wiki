@@ -165,6 +165,12 @@ Como es de esperar el departamento con mayor poblacion es el de cundinamarca/bog
 
 La poblacion puede ser representada en numero total o como razon (ratio). A continuacion procederemos a explicar el proceso de integracion de datos y estandardizacion del id de departamento y municipalidad.
 
+#### Normalizacion de los IDs
+
+Los ids de los datos procedentes del OpenData no coincidian con los de los datos geograficos de GADM por lo que una normalizacion de datos era requerida en este caso. Decidimos adaptarnos al formato de GADM ya que los archivos geograficos se regian por este estandard. Para normalizar los ids decidimos utilizar el nombre de los departamentos/municipios. Utilizando tecnicas de Text Mining (Expresiones regulares) normalizamos los datos textuales de las dos fuentes de datos (OpenData y GADM) para crear una tabla de referencia. Para ello utilizamos las librerias `stringr` y `stringi` para convertir todos los nombres a minuscula y normalizar nombres alternativos de algunos departamento p.e: _n.santander / norte de santander /_ o _s.andres / san andres / san andres y providencia_. Otra dificultad estaba constituida por caracteristicas linguisticas del castellano p.e tildes. Para ello formateamos todo el texto de _UTF-8_ a _Latin-ASCII _. Otras normalizaciones fueron todo _indefinido | sin valor  --> NA_ . Ademas separamos los valores que eran a nivel nacional (Colombia, id = 170). 
+
+`ind$nommpio <- tolower(ind$nommpio); `
+`ind$nommpio <- stringi::stri_trans_general(ind$nommpio, 'Latin-ASCII')`
 
 
 
