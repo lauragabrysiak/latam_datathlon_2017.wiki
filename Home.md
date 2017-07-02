@@ -158,10 +158,12 @@ Al integrar los valores con el mapa base, podemos utilizar la libreria `ggplo2` 
   `scale_x_continuous(limits=c(-80,-65))+`
   `scale_y_continuous(limits=c(-5,13)  )`
 
+
 Como es de esperar el departamento con mayor poblacion es el de cundinamarca/bogota:
+
 ![Poblacion de Colombia 2010](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Pop_dep.png)
 
-
+La poblacion puede ser representada en numero total o como razon (ratio). A continuacion procederemos a explicar el proceso de integracion de datos y estandardizacion del id de departamento y municipalidad.
 
 
 
