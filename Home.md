@@ -128,15 +128,19 @@ Los datos pueden ser adquiridos en el portal de GADM y ser descargados en divers
 #### Lectura de los datos y creacion de los mapas
 Los datos .shp pueden ser integrados a R con la libreria 'sp'. Ademas de leer los datos con las coordinadas, un mapa se crea con el comando `fortify`:
 
-`COL.m.data <- readShapeSpatial('~/GitHub/latam_datathlon_2017/../COL_adm2.shp')
+`COL.m.data <- readShapeSpatial('~/GitHub/latam_datathlon_2017/../COL_adm2.shp')`
 
- COL.m.coord <- fortify(COL.m.data)`
+`COL.m.coord <- fortify(COL.m.data)`
 
-  * RColorBrewer
-  * maptools
-  * scales
+El mapa creado se utilizara como base para luego visualizar los valores calculados.
+
 #### Integracion de los mapas con base de datos. (Valores a visualizar)
 
+Luego del proceso de limpieza de datos y de calcular los valores relevantes para este proyecto, estos se pueden integrar con el mapa con el comando `merge`. El comando merge necesita un primary key/index para integrar los dos datos. En este caso, adaptamos el codigo de departamento y de municipalidad al estandard de GADM. Este procedimiento sera descrito en la proxima seccion. 
+
+`COL.map <- merge(COL.m.coord, `
+                 `variable, `
+                 `by = 'id')`
 
 
 
