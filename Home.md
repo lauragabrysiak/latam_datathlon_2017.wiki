@@ -64,8 +64,8 @@ Decidimos que aunque no existían muchos valores ausentes para el 'consecutivo' 
 
 ### Exploración de departamentos
 Notamos algunas ocurrencias extrañas con relación a los departamentos, las cuales exploramos  a continuación.
-* Diferencia de nombres: nomdepto. Por cada departamento Colombiano, identificado por un 'iddepto' unico, existian varios variables de 'nomdepto', ya que los nombres de los departamentos no estaban estandarizados.
-* Extranjeros: existia un depto llamado Extranjeros que no corresponde con un departamendo Colombiano actual.
+* Diferencia de nombres: nomdepto. Por cada departamento colombiano, identificado por un 'iddepto' único, existían varias variables de 'nomdepto', ya que los nombres de los departamentos no estaban estandarizados.
+* Extranjeros: existia un nomdepto llamado Extranjeros que no corresponde con un departamento colombiano actual.
 * Bogotá: La capital de Colombia se presentaba como un departamento en el dataset 
 
 ### Exploración de relación entre indicadores
