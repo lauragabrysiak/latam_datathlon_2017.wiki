@@ -73,7 +73,7 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
 
 ### Exploración de indicadores
 Los indicadores encontrados en el dataset de Indicadores de Salud son los siguientes:    
-* Variables de datos abiertos (19)
+* Variables de datos abiertos (19)  
       * ttdiesti: Tasa de mortalidad infantil estimada  
       * ctrmormt: Mortalidad materna a 42 días  
       * caelacex: Duración de la lactancia materna exclusiva en menores de 3 años  
