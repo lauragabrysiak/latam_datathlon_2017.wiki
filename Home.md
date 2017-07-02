@@ -103,7 +103,7 @@ Agrupamos los indicadores en cuatro categorias:
 3. Nutrición
 4. Otro  
 
-![Tabla Indicadores Categorias](https://github.com/gralgomez/latam_datathlon_2017/blob/master/Indicadores_descripcion.gif)
+![Tabla Indicadores Categorias](https://github.com/gralgomez/latam_datathlon_2017/blob/master/images/Indicadores_descripcion.gif)
 
 Notamos que no todos los indicadores tenian valores para todos los años, por lo cual decidimos usar solo los indicadores con los cuales podriamos comparar valores a travez de los años. 
 
@@ -111,6 +111,9 @@ Notamos que no todos los indicadores tenian valores para todos los años, por lo
  * Alta correlación negativa entre 'ttdiesti' (Tasa de mortalidad infantil estimada) y 'pcrparin' (Porcentaje partos institucionales)
  * Alta correlación positiva entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'pcrparin' (Porcentaje partos institucionales)
  * Alta correlación negativa entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'ttdiesti'(Tasa de mortalidad infantil estimada), al igual que entre 'pcrrncpn y 'ttdnesti' (Tasa de mortalidad estimada en menores de 5 años)
+
+![Tabla correlacion indicadores 2010]
+(https://github.com/gralgomez/latam_datathlon_2017/blob/master/images/2010_indicador_corr_by_depto.gif)
 
 ### Visualización 
 Para la visualización, 
