@@ -138,9 +138,29 @@ El mapa creado se utilizara como base para luego visualizar los valores calculad
 
 Luego del proceso de limpieza de datos y de calcular los valores relevantes para este proyecto, estos se pueden integrar con el mapa con el comando `merge`. El comando merge necesita un primary key/index para integrar los dos datos. En este caso, adaptamos el codigo de departamento y de municipalidad al estandard de GADM. Este procedimiento sera descrito en la proxima seccion. 
 
-`COL.map <- merge(COL.m.coord, `
-                 `variable, `
-                 `by = 'id')`
+`COL.map <- merge(COL.m.coord, variable, by = 'id')`
+
+Al integrar los valores con el mapa base, podemos utilizar la libreria `ggplo2` para visualizar los datos. Antes de visualizar las variables seleccionadas visualizamos la poblacion de Colombia de 2010 como variable de control:
+
+`mapColDep <- ggplot() +`
+  `geom_polygon(data = COL.map,`
+               `inherit.aes = TRUE,`
+               `aes(x = long, y = lat, `
+                   `group = group, `
+                   `fill = pop, #pop/max(pop)`
+                   `color = color),`
+               `colour ='grey24',`
+               `alpha = 0.95,`
+               `size = 0.1,`
+               `na.rm = TRUE) +`
+
+  `labs(title = 'Colombia', fill = '') +`
+  `labs(x='',y='',title='Colombia - Poblacion 2010') +`
+
+  `scale_x_continuous(limits=c(-80,-65))+`
+  `scale_y_continuous(limits=c(-5,13)  )`
+
+
 
 
 
