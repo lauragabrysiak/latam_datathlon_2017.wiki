@@ -75,7 +75,7 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
 
 ### Modelaje
 * Creación de un puntaje de salud para la comparación de inversiones de salud entre departamentos 
-    * Open Data variables (19)
+    * Variables de datos abiertos (19)
       * ttdiesti: Tasa de mortalidad infantil estimada
       * ctrmormt: Mortalidad materna a 42 días
       * caelacex: Duración de la lactancia materna exclusiva en menores de 3 años
