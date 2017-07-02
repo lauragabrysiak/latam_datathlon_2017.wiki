@@ -22,6 +22,7 @@ Empezamos por revisar los archivos de datos que fueron compartidos con nosotros 
   * readr
   * data.table
   * Hmisc
+  * tidyr
   
 ### Exploración Inicial:
 **Tamaño de tabla de datos:** (2868, 102)  
@@ -74,8 +75,8 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
 Los indicadores encontrados en el dataset de Indicadores de Salud son los siguientes:  
 * Variables de datos abiertos (19)
       * ttdiesti: Tasa de mortalidad infantil estimada
-      * ctrmormt: Mortalidad materna a 42 días
-      * caelacex: Duración de la lactancia materna exclusiva en menores de 3 años
+      * ctrmormt: Mortalidad materna a 42 días  
+      * caelacex: Duración de la lactancia materna exclusiva en menores de 3 años  
       * pcrparin: Porcentaje partos institucionales
       * rtrmorpu: Razón de mortalidad materna a 42 días
       * pbepredc: Prevalencia de desnutrición crónica
