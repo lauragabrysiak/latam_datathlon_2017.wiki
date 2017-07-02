@@ -117,9 +117,12 @@ Notamos que no todos los indicadores tenian valores para todos los años, por lo
 ### Datos geoespaciales (GIS) y Visualización 
 
 Para visualizar los datos en un formato geografico utilizamos los datos en formato '.shp' (shapefile) del GADM. [GADM](http://www.gadm.org/) es una base de datos espacial con mapas administrativos de todos los paises del mundo. Nos brinda los datos necesarios para visualizar el mapa de Colombia, y los departamentos. Los pasos que seguimos fueron:
-1. Obt
-2. 
-3. 
+
+1. Obtencion de los datos geoespaciales (Fuente: GADM)
+
+2. Lectura de los datos y creacion de los mapas
+
+3. Integracion de los mapas con base de datos. (Valores a visualizar)
 
 
 
