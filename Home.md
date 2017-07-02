@@ -115,10 +115,26 @@ Notamos que no todos los indicadores tenian valores para todos los años, por lo
 ![Table correlacion indicadores 2010](https://github.com/gralgomez/latam_datathlon_2017/blob/master/images/2010_indicador_corr_by_depto.gif)
 
 ### Visualización 
-Para la visualización, usamos una libreria del [DON'T RECALL THE NAME - @LAURA CAN YOU PLEASE FILL IN] que nos brinda los datos necesarios para visualizar el mapa de Colombia, y los departamentos. Los pasos que seguimos fueron:
-1. 
-2. 
-3. 
+Para la visualización, usamos una libreria del ggplot2 combinada con sp, RColorBrewer, maptools y scales que nos brinda las herramientas necesarias para visualizar el mapa de Colombia, y los departamentos. Los pasos que seguimos fueron:
+
+1. Obtener los datos en formato .shp
+
+`readShapeSpatial('~/GitHub/latam17/.../COL_adm1.shp')`
+
+2. Leer los datos .shp y convertirlos a mapa
+
+`fortify(COL.d.data)`
+
+3. Incluir los valores a visualizar
+
+`merge(COL.d.coord, ind.var9.dep, by = 'id')`
+
+### Visualización - Resultados
+
+![Var: ttdiesti](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/var1_dep.png)
+
+
+
 
 
 
