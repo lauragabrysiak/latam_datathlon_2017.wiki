@@ -102,7 +102,7 @@ Agrupamos los indicadores en cuatro categorias:
 3. Nutrición
 4. Otro  
 
-
+![Tabla Indicadores Categorias](https://github.com/gralgomez/latam_datathlon_2017/blob/master/Indicadores_descripcion.gif)
 
 Notamos que no todos los indicadores tenian valores para todos los años, por lo cual decidimos usar solo los indicadores con los cuales podriamos comparar valores a travez de los años. 
 
