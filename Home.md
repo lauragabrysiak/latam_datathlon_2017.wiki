@@ -74,7 +74,7 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
  * Alta correlación negativa entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'ttdiesti'(Tasa de mortalidad infantil estimada), al igual que entre 'pcrrncpn y 'ttdnesti' (Tasa de mortalidad estimada en menores de 5 años)
 
 ### Modelaje
-* Creación de un puntaje de salud para comparación las inversiones de salud entre departamentos
+* Creación de un puntaje de salud para la comparación de inversiones de salud entre departamentos 
     * Open Data variables (19)
       * ttdiesti: Tasa de mortalidad infantil estimada
       * ctrmormt: Mortalidad materna a 42 días
