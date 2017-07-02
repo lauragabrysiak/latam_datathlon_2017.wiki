@@ -67,6 +67,7 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
 * Diferencia de nombres: nomdepto. Por cada departamento colombiano, identificado por un 'iddepto' único, existían varias variables de 'nomdepto', ya que los nombres de los departamentos no estaban estandarizados.
 * Extranjeros: existia un nomdepto llamado Extranjeros que no corresponde con un departamento colombiano actual.
 * Bogotá: La capital de Colombia se presentaba como un departamento en el dataset 
+* Sin Informacion / No Definidos: Existia un departamento 'iddepto' == 9, el cual representa datos no definidos por departamentos.
 
 ### Exploración de indicadores
 Agrupamos los indicadores en cuatro categorias:
