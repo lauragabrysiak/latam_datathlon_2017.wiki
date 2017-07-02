@@ -69,13 +69,12 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
 * Bogotá: La capital de Colombia se presentaba como un departamento en el dataset 
 
 ### Exploración de relación entre indicadores
- * Alta correlacion negativa entre 'ttdiesti' (Tasa de mortalidad infanctil estimada) y 'pcrparin' (Porcentaje partos institucionales)
- * Alta correlacion positiva entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'pcrparin' (Porcentaje partos institucionales)
- * Alta correlacion negativa entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'ttdiesti'(Tasa de mortalidad infanctil estimada), al igual que entre 'pcrrncpn y 'ttdnesti' (Tasa de mortalidad estimada en menores de 5 años)
+ * Alta correlación negativa entre 'ttdiesti' (Tasa de mortalidad infantil estimada) y 'pcrparin' (Porcentaje partos institucionales)
+ * Alta correlación positiva entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'pcrparin' (Porcentaje partos institucionales)
+ * Alta correlación negativa entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'ttdiesti'(Tasa de mortalidad infantil estimada), al igual que entre 'pcrrncpn y 'ttdnesti' (Tasa de mortalidad estimada en menores de 5 años)
 
-### Modeling
-* Creating a health score to compare states with each other
-Health expenditure
+### Modelaje
+* Creación de un puntaje de salud para comparación las inversiones de salud entre departamentos
     * Open Data variables (19)
       * ttdiesti: Tasa de mortalidad infantil estimada
       * ctrmormt: Mortalidad materna a 42 días
