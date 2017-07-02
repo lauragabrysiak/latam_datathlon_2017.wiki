@@ -2,7 +2,6 @@
 Visualización de indicadores de salud en Colombia.
 ***
 
-
 ## Introducción
 El objetivo de este proyecto es generar una visualización que transforme los datos del área de salud de Colombia a algo que genere conocimientos para líderes y ciudadanos. Específicamente, buscamos informar sobre las diferencias en salud a través de los departamentos colombianos. 
 
@@ -115,38 +114,10 @@ Notamos que no todos los indicadores tenian valores para todos los años, por lo
 ![Table correlacion indicadores 2010](https://github.com/gralgomez/latam_datathlon_2017/blob/master/images/2010_indicador_corr_by_depto.gif)
 
 ### Visualización 
-Para la visualización, usamos una libreria del ggplot2 combinada con sp, RColorBrewer, maptools y scales que nos brinda las herramientas necesarias para visualizar el mapa de Colombia, y los departamentos. Los pasos que seguimos fueron:
-
-1. Obtener los datos en formato .shp
-
-`readShapeSpatial('~/GitHub/latam17/.../COL_adm1.shp')`
-
-2. Leer los datos .shp y convertirlos a mapa
-
-`fortify(COL.d.data)`
-
-3. Incluir los valores a visualizar
-
-`merge(COL.d.coord, ind.var9.dep, by = 'id')`
-
-### Visualización - Resultados
-
-
-
-![Var ttdiesti](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/var1_dep.png)
-![Var ttdiesti](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/mar1_municipalities.png)
-![Var ctrmormt](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var2_dep.png)
-![Var pcrparin](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var4_dep.png)
-![Var rtrmorpu](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var5_dep.png)
-![Var pcrperca](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/var9_dep.png)
-![Var ttdnesti](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var13_dep.png)
-![Var pcrrncpn](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var15_dep.png)
-![Var cgrnacim](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var16_dep.png)
-
-
-
-
-
+Para la visualización, usamos una libreria del GADM. [GADM](http://www.gadm.org/) es una base de datos espacial de las fronteras administrativas del mundo. Nos brinda los datos necesarios para visualizar el mapa de Colombia, y los departamentos. Los pasos que seguimos fueron:
+1. 
+2. 
+3. 
 
 
 
