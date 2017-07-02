@@ -68,6 +68,7 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
 * Extranjeros: existia un nomdepto llamado Extranjeros que no corresponde con un departamento colombiano actual.
 * Bogotá: La capital de Colombia se presentaba como un departamento en el dataset 
 * Sin Informacion / No Definidos: Existia un departamento 'iddepto' == 9, el cual representa datos no definidos por departamentos.
+* Colombia: existia una variable entre departamentos que representaba los valores de indicadores por todo el pais. 
 
 ### Exploración de indicadores
 Agrupamos los indicadores en cuatro categorias:
@@ -75,6 +76,7 @@ Agrupamos los indicadores en cuatro categorias:
 2. Maternidad/Fecundidad
 3. Nutrición
 4. Otro
+ *** WOULD LOVE TO EMBED THE TABLE WE HAVE 'Variables_descripcion' IN THE GOOGLE DRIVE INTO THE FINAL NOTEBOOK ***
 
 ### Exploración de relación entre indicadores
  * Alta correlación negativa entre 'ttdiesti' (Tasa de mortalidad infantil estimada) y 'pcrparin' (Porcentaje partos institucionales)
