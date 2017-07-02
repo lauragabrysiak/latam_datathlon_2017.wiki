@@ -126,6 +126,15 @@ Para visualizar los datos en un formato geografico utilizamos los datos en forma
 Los datos pueden ser adquiridos en el portal de GADM y ser descargados en diversos formatos (ESRI, shp, etc). EL formato seleccionado para este projecto es el 'shapefile'(.shp).
 
 #### Lectura de los datos y creacion de los mapas
+Los datos .shp pueden ser integrados a R con la libreria 'sp'. Ademas de leer los datos con las coordinadas, un mapa se crea con el comando `fortify`:
+
+`COL.m.data <- readShapeSpatial('~/GitHub/latam_datathlon_2017/../COL_adm2.shp')
+
+ COL.m.coord <- fortify(COL.m.data)`
+
+  * RColorBrewer
+  * maptools
+  * scales
 #### Integracion de los mapas con base de datos. (Valores a visualizar)
 
 
