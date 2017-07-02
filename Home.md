@@ -72,15 +72,15 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
 * Colombia: existia una variable entre departamentos que representaba los valores de indicadores por todo el pais. 
 
 ### Exploración de indicadores
-Los indicadores encontrados en el dataset de Indicadores de Salud son los siguientes:  
+Los indicadores encontrados en el dataset de Indicadores de Salud son los siguientes:    
 * Variables de datos abiertos (19)
-      * ttdiesti: Tasa de mortalidad infantil estimada
+      * ttdiesti: Tasa de mortalidad infantil estimada  
       * ctrmormt: Mortalidad materna a 42 días  
       * caelacex: Duración de la lactancia materna exclusiva en menores de 3 años  
-      * pcrparin: Porcentaje partos institucionales
-      * rtrmorpu: Razón de mortalidad materna a 42 días
-      * pbepredc: Prevalencia de desnutrición crónica
-      * ptrldeng: Letalidad de Dengue grave
+      * pcrparin: Porcentaje partos institucionales  
+      * rtrmorpu: Razón de mortalidad materna a 42 días  
+      * pbepredc: Prevalencia de desnutrición crónica  
+      * ptrldeng: Letalidad de Dengue grave  
       * pbretaia: Porcentaje de brotes de ETA con identificación de agentes patógenos en muestras biológicas alimentos y superficies /ambientales
       * pcrperca: Porcentaje de partos atendidos por personal calificado
       * pbehtaco: Porcentaje de población con hipertensión arterial diagnosticada en 2 o más consultas
