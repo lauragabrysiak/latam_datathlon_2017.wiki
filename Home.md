@@ -68,6 +68,13 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
 * Extranjeros: existia un nomdepto llamado Extranjeros que no corresponde con un departamento colombiano actual.
 * Bogotá: La capital de Colombia se presentaba como un departamento en el dataset 
 
+### Exploración de indicadores
+Agrupamos los indicadores en cuatro categorias:
+1. Infantil
+2. Maternidad/Fecundidad
+3. Nutrición
+4. Otro
+
 ### Exploración de relación entre indicadores
  * Alta correlación negativa entre 'ttdiesti' (Tasa de mortalidad infantil estimada) y 'pcrparin' (Porcentaje partos institucionales)
  * Alta correlación positiva entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'pcrparin' (Porcentaje partos institucionales)
@@ -98,8 +105,9 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
 
 
 ### Validación
-### Visualización 
 
+### Visualización 
+Usando conjunto de datos de 
 
 
 
