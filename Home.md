@@ -16,15 +16,16 @@ Empezamos por revisar los archivos de datos que fueron compartidos con nosotros 
 ### Pre-procesamiento de Datos
 ### Herramienta
 * R: librerías 
-  * ggplot2
-  * sp #// spatial data
-  * RColorBrewer
-  * maptools
-  * scales
   * readr
   * data.table
   * Hmisc
   * tidyr
+
+  * ggplot2
+  * sp
+  * RColorBrewer
+  * maptools
+  * scales
   
 ### Exploración Inicial:
 **Tamaño de tabla de datos:** (2868, 102)  
@@ -113,9 +114,10 @@ Notamos que no todos los indicadores tenian valores para todos los años, por lo
 
 ![Table correlacion indicadores 2010](https://github.com/gralgomez/latam_datathlon_2017/blob/master/images/2010_indicador_corr_by_depto.gif)
 
-### Visualización 
-Para la visualización, usamos una libreria del GADM. [GADM](http://www.gadm.org/) es una base de datos espacial de las fronteras administrativas del mundo. Nos brinda los datos necesarios para visualizar el mapa de Colombia, y los departamentos. Los pasos que seguimos fueron:
-1. 
+### Datos geoespaciales (GIS) y Visualización 
+
+Para visualizar los datos en un formato geografico utilizamos los datos en formato '.shp' (shapefile) del GADM. [GADM](http://www.gadm.org/) es una base de datos espacial con mapas administrativos de todos los paises del mundo. Nos brinda los datos necesarios para visualizar el mapa de Colombia, y los departamentos. Los pasos que seguimos fueron:
+1. Obt
 2. 
 3. 
 
