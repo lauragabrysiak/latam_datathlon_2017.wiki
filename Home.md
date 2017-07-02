@@ -66,14 +66,12 @@ Decidimos que aunque no existian muchos valores ausentes para 'consecutivo' y la
 Notamos algunas ocurrencias extrañas con relacion a los departamentos, las cuales exploramos acontinuacion.
 * Diferencia de nombres: nomdepto. Por cada departamento Colombiano, identificado por un 'iddepto' unico, existian varios variables de 'nomdepto', ya que los nombres de los departamentos no estaban estandarizados.
 * Extranjeros: existia un depto llamado Extranjeros que no corresponde con un departamendo Colombiano actual.
-* Bogotá 
+* Bogotá: La capital de Colombia se presentaba como un departamento en el dataset 
 
 ### Exploracion de relación entre indicadores
  * Alta correlacion negativa entre 'ttdiesti' (Tasa de mortalidad infanctil estimada) y 'pcrparin' (Porcentaje partos institucionales)
  * Alta correlacion positiva entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'pcrparin' (Porcentaje partos institucionales)
  * Alta correlacion negativa entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'ttdiesti'(Tasa de mortalidad infanctil estimada), al igual que entre 'pcrrncpn y 'ttdnesti' (Tasa de mortalidad estimada en menores de 5 años)
-
-
 
 ### Modeling
 * Creating a health score to compare states with each other
