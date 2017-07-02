@@ -94,11 +94,11 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
       * cgrnacim: Número anual de nacimientos
       * pbepredg: Prevalencia de desnutrición global
       * pgeembar: Porcentaje de mujeres de 15 a 19 años alguna vez embarazadas (ya son madres o están embarazadas por primera vez)
-      * paemetmo: Porcentaje de mujeres con uso actual de métodos mode
+      * paemetmo: Porcentaje de mujeres con uso actual de métodos modernos
 
 
 ### Validation
-### visualización 
+### Visualización 
 
 
 
