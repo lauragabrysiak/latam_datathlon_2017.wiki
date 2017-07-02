@@ -1,4 +1,6 @@
 # Bienvenidos al wiki del DATATHON LATAM 2017!
+***
+
 
 ## Introducción
 El objetivo de este proyecto es generar una visualización que transforme los datos del área de salud de Colombia a algo que genere conocimientos para líderes y ciudadanos. Específicamente, buscamos informar sobre las diferencias en salud a través de los departamentos colombianos. 
@@ -99,7 +101,8 @@ Agrupamos los indicadores en cuatro categorias:
 2. Maternidad/Fecundidad
 3. Nutrición
 4. Otro  
- *** WOULD LOVE TO EMBED THE TABLE WE HAVE 'Variables_descripcion' IN THE GOOGLE DRIVE INTO THE FINAL NOTEBOOK ***
+
+
 
 Notamos que no todos los indicadores tenian valores para todos los años, por lo cual decidimos usar solo los indicadores con los cuales podriamos comparar valores a travez de los años. 
 
