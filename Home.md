@@ -71,21 +71,8 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
 * Colombia: existia una variable entre departamentos que representaba los valores de indicadores por todo el pais. 
 
 ### Exploración de indicadores
-Agrupamos los indicadores en cuatro categorias:
-1. Infantil
-2. Maternidad/Fecundidad
-3. Nutrición
-4. Otro  
- *** WOULD LOVE TO EMBED THE TABLE WE HAVE 'Variables_descripcion' IN THE GOOGLE DRIVE INTO THE FINAL NOTEBOOK ***
-
-### Exploración de relación entre indicadores
- * Alta correlación negativa entre 'ttdiesti' (Tasa de mortalidad infantil estimada) y 'pcrparin' (Porcentaje partos institucionales)
- * Alta correlación positiva entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'pcrparin' (Porcentaje partos institucionales)
- * Alta correlación negativa entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'ttdiesti'(Tasa de mortalidad infantil estimada), al igual que entre 'pcrrncpn y 'ttdnesti' (Tasa de mortalidad estimada en menores de 5 años)
-
-### Modelaje
-* Creación de un puntaje de salud para la comparación de inversiones de salud entre departamentos 
-    * Variables de datos abiertos (19)
+Los indicadores encontrados en el dataset de Indicadores de Salud son los siguientes:  
+* Variables de datos abiertos (19)
       * ttdiesti: Tasa de mortalidad infantil estimada
       * ctrmormt: Mortalidad materna a 42 días
       * caelacex: Duración de la lactancia materna exclusiva en menores de 3 años
@@ -106,8 +93,19 @@ Agrupamos los indicadores en cuatro categorias:
       * pgeembar: Porcentaje de mujeres de 15 a 19 años alguna vez embarazadas (ya son madres o están embarazadas por primera vez)
       * paemetmo: Porcentaje de mujeres con uso actual de métodos modernos
 
+Agrupamos los indicadores en cuatro categorias:
+1. Infantil
+2. Maternidad/Fecundidad
+3. Nutrición
+4. Otro  
+ *** WOULD LOVE TO EMBED THE TABLE WE HAVE 'Variables_descripcion' IN THE GOOGLE DRIVE INTO THE FINAL NOTEBOOK ***
 
-### Validación
+Notamos que no todos los indicadores tenian valores para todos los años, por lo cual decidimos usar solo los indicadores con los cuales podriamos comparar valores a travez de los años. 
+
+### Exploración de relación entre indicadores
+ * Alta correlación negativa entre 'ttdiesti' (Tasa de mortalidad infantil estimada) y 'pcrparin' (Porcentaje partos institucionales)
+ * Alta correlación positiva entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'pcrparin' (Porcentaje partos institucionales)
+ * Alta correlación negativa entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'ttdiesti'(Tasa de mortalidad infantil estimada), al igual que entre 'pcrrncpn y 'ttdnesti' (Tasa de mortalidad estimada en menores de 5 años)
 
 ### Visualización 
 Usando conjunto de datos de 
