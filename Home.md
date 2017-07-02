@@ -1,4 +1,5 @@
-# Bienvenidos al wiki del DATATHON LATAM 2017!
+# Bienvenidos al wiki del DATATHON LATAM 2017!  
+Visualización de indicadores de salud en Colombia.
 ***
 
 
