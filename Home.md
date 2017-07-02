@@ -75,7 +75,7 @@ Agrupamos los indicadores en cuatro categorias:
 1. Infantil
 2. Maternidad/Fecundidad
 3. Nutrición
-4. Otro
+4. Otro  
  *** WOULD LOVE TO EMBED THE TABLE WE HAVE 'Variables_descripcion' IN THE GOOGLE DRIVE INTO THE FINAL NOTEBOOK ***
 
 ### Exploración de relación entre indicadores
