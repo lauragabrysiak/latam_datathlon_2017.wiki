@@ -140,7 +140,7 @@ Luego del proceso de limpieza de datos y de calcular los valores relevantes para
 
 `COL.map <- merge(COL.m.coord, variable, by = 'id')`
 
-Al integrar los valores con el mapa base, podemos utilizar la libreria `ggplo2` para visualizar los datos. Antes de visualizar las variables seleccionadas visualizamos la poblacion de Colombia de 2010 como variable de control:
+Al integrar los valores con el mapa base, podemos utilizar la libreria `ggplot2` para visualizar los datos. Antes de visualizar las variables seleccionadas visualizamos la poblacion de Colombia de 2010 como variable de control:
 
 `mapColDep <- ggplot() +`
   `geom_polygon(data = COL.map,`
@@ -159,7 +159,7 @@ Al integrar los valores con el mapa base, podemos utilizar la libreria `ggplo2` 
   `scale_y_continuous(limits=c(-5,13)  )`
 
 
-Como es de esperar el departamento con mayor poblacion es el de cundinamarca/bogota:
+Como es de esperar el departamento con mayor poblacion es el de Cundinamarca/Bogotá:
 
 ![Poblacion de Colombia 2010](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Pop_dep.png)
 
