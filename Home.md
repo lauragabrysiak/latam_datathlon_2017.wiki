@@ -85,7 +85,7 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
       * ptrldeng: Letalidad de Dengue grave
       * pbretaia: Porcentaje de brotes de ETA con identificación de agentes patógenos en muestras biológicas alimentos y superficies /ambientales
       * pcrperca: Porcentaje de partos atendidos por personal calificado
-      * pbehtaco: Porcentaje de población con hipertension arterial diagnosticada en 2 o más consultas
+      * pbehtaco: Porcentaje de población con hipertensión arterial diagnosticada en 2 o más consultas
       * igrtgfec: Tasa Global de Fecundidad
       * pbrmivih: Porcentaje de transmisión materno infantil de VIH
       * ttdnesti: Tasa de mortalidad estimada en menores de 5 años
