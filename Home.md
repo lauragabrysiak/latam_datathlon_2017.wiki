@@ -202,7 +202,7 @@ Como previamente mencionado, las variables fueron elegidas en base a capacidad i
   `#rtrmorpu (5) - Razón de mortalidad materna a 42 días`
 
   `#ttdiesti (1) - Tasa de mortalidad infantil estimada`
-	
+	* La tasa de mortalidad infantil esta presente en zonas mayormente rurales y tiene una correlacion inversa con los partos institucionales. 
 A continuación, los mapas creados:
 
 
