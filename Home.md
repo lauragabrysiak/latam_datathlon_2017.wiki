@@ -232,8 +232,4 @@ Para proyectos futuros, nos gustaria también analizar y visualizar los indicado
 
 #### Recomiendaciones para Datos Abiertos
 Al usar la plataforma de Datos Abiertos del gobierno Colombiano, nos impresiono mucho la inversion de recursos que han
-asignado para asegurarsen de que el país se beneficie de las oportunidades que existen en las Ciencias de Datos. Recomendariamos i
-un enfoque mas grande el la documentacion de las fuentes de datos, explicando con mas detalle exactamente que
- representa cada variable, ya que fue un area donde encontramos que no teniamos toda la informacion necesaria. También es 
-importante que al tiempo de adquirir los datos en el campo se estandarizen los nombres de los municipios y los departamentos
-ya que existian muchas variaciones estos en el dataset original. 
+asignado para asegurarsen de que el país se beneficie de las oportunidades que existen en las Ciencias de Datos. Recomendariamos un enfoque mas grande el la documentacion de las fuentes de datos, explicando con mas detalle exactamente que representa cada variable, ya que fue un area donde encontramos que no teniamos toda la informacion necesaria. También es importante que al tiempo de adquirir los datos en el campo se estandarizen los nombres de los municipios y los departamentosya que existian muchas variaciones estos en el dataset original. 
