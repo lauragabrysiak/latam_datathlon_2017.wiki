@@ -117,7 +117,7 @@ Notamos que no todos los indicadores tenían valores para todos los años, por l
 ![Table correlacion indicadores 2010](https://github.com/gralgomez/latam_datathlon_2017/blob/master/images/2010_indicador_corr_by_depto.gif)
 
 ### Formateo de Datos de Salud ###
-Decidimos visualizar los datos de salud a nivel departamental, lo cual requería reformatear la tabla y aggregar los valores de los indicadores ya que cada instancia en el dataset original representa un municipi. Para esto usamos 
+Decidimos visualizar los datos de salud a nivel departamental, lo cual requería reformatear la tabla y aggregar los valores de los indicadores a nivel del 'iddepto' ya que cada instancia en el dataset original representa un municipio. Para esto usamos la el siguiente codigo, aggregando con el promedio del valor del indicador para todos los municipios formando parte del departamento. 
 
 `ind.var1.dep <- aggregate(ind.var1[,c(7)], list(ind.var1$iddepto), mean)  
  colnames(ind.var1.dep)[1] <- 'id'  
