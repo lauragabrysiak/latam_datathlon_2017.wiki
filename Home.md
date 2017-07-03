@@ -206,6 +206,10 @@ Como previamente mencionado, las variables fueron elegidas en base a capacidad i
 	* A nivel de municipalidad, hay mucha informacion sobre las municipalidades (id, valores) faltantes lo cual se refleja en el mapa. Las zonas rurales 'criticas' no ofrecen una informacion mas detallada sobre que municipalidades requieren de mayor atencion. 
 
 A continuación, los mapas creados. Los departamentos con zonas indicadas en gris indican que los datos no cubrian estas zonas (NAs) y por lo tanto no se pueden representar en el mapa.
+![Var1: Tasa de mortalidad infantil estimada](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var1_dep_2.png)
+
+![Var1: Tasa de mortalidad infantil estimada](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var1_mun.png)
+
 
 #### Conclusiones
 
@@ -223,10 +227,6 @@ investigue por su propia cuenta diferentes variables y pueda ver como estos indi
 Para proyectos futuros, nos gustaria también analizar y visualizar los indicadores de salud contra indicadores de inversion 
 gubernamental para entender como el gobierno puede mejor distribuir fondos para mejorar la salud del pais.
 
-#### Recomiendaciones para Datos Abiertos
+#### Recomendaciones para Datos Abiertos
 Al usar la plataforma de Datos Abiertos del gobierno Colombiano, nos impresiono mucho la inversion de recursos que han
-asignado para asegurarsen de que el país se beneficie de las oportunidades que existen en las Ciencias de Datos. Recomendariamos i
-un enfoque mas grande el la documentacion de las fuentes de datos, explicando con mas detalle exactamente que
- representa cada variable, ya que fue un area donde encontramos que no teniamos toda la informacion necesaria. También es 
-importante que al tiempo de adquirir los datos en el campo se estandarizen los nombres de los municipios y los departamentos
-ya que existian muchas variaciones estos en el dataset original. 
+asignado para asegurarsen de que el país se beneficie de las oportunidades que existen en las Ciencias de Datos. Recomendariamos un enfoque mas grande el la documentacion de las fuentes de datos, explicando con mas detalle exactamente que representa cada variable, ya que fue un area donde encontramos que no teniamos toda la informacion necesaria. También es importante que al tiempo de adquirir los datos en el campo se estandarizen los nombres de los municipios y los departamentosya que existian muchas variaciones estos en el dataset original. 
