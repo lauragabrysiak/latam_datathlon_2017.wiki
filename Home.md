@@ -178,7 +178,7 @@ La población puede ser representada en número total o como proporción (ratio)
 
 #### Normalización de los Identificadores (IDs)
 
-Los ids de los datos procedentes del OpenData no coincidían con los de los datos geográficos de GADM por lo que una normalización de datos era requerida en este caso. Decidimos adaptarnos al formato de GADM ya que los archivos geográficos se regían por este estándar. Para normalizar los ids decidimos utilizar el nombre de los departamentos/municipios. Utilizando técnicas de minería de texto (Text Mining) (Expresiones regulares) Para ello utilizamos las librerias stringr y stringi para convertir todos los nombres a minuscula y normalizar nombres alternativos de algunos departamentos, por ejemplo: (_n.santander - norte de santander_) o (_s.andres - san andres - san andres y providencia_). Normalizamos los datos textuales de las dos fuentes de datos (OpenData y GADM) para crear una tabla de referencia. Otra dificultad estuvo constituida por características lingüísticas del castellano por ejemplo: _tildes_ y otros caracteres espaciales. Para ello formateamos todo el texto de UTF-8 a _Latin-ASCII _. Otras normalizaciones que se hicieron fueron todo *indefinido | sin valor --> NA*. Ademas, separamos los valores que eran a nivel nacional (_Colombia, id = 170_) para solo analyzar valores que estuviesen vinculados a departamentos o municipalidades. 
+Los ids de los datos procedentes del OpenData no coincidían con los de los datos geográficos de GADM por lo que una normalización de datos era requerida en este caso. Decidimos adaptarnos al formato de GADM ya que los archivos geográficos se regían por este estándar. Para normalizar los ids decidimos utilizar el nombre de los departamentos/municipios. Utilizando técnicas de minería de texto (Text Mining) (Expresiones regulares) Para ello utilizamos las librerias stringr y stringi para convertir todos los nombres a minuscula y normalizar nombres alternativos de algunos departamentos, por ejemplo: (_n.santander - norte de santander_) o (_s.andres - san andres - san andres y providencia_). Normalizamos los datos textuales de las dos fuentes de datos (OpenData y GADM) para crear una tabla de referencia. Otra dificultad estuvo constituida por características lingüísticas del castellano por ejemplo: _tildes_ y otros caracteres espaciales. Para ello formateamos todo el texto de UTF-8 a _Latin-ASCII _. Otras normalizaciones que se hicieron fueron todo *indefinido | sin valor --> NA*. Ademas, separamos los valores que eran a nivel nacional (_Colombia, id = 170_) para solo analizar valores que estuviesen vinculados a departamentos o municipalidades. Aun despues de este proceso, experimentamos muchas dificultades a nivel de municipalidad ya que la normalizacion de las municipalidades (n = 1065) no resulto tan exitosa como los departamentos (n = 32). Muchas de las municipalidades no estaban incluidas en el directorio del GADM y por lo tanto no pudieron ser normalizadas. 
 
 `ind$nommpio <- tolower(ind$nommpio); `
 `ind$nommpio <- stringi::stri_trans_general(ind$nommpio, 'Latin-ASCII')`
@@ -203,8 +203,9 @@ Como previamente mencionado, las variables fueron elegidas en base a capacidad i
 
   `#ttdiesti (1) - Tasa de mortalidad infantil estimada`
 	* La tasa de mortalidad infantil esta presente en zonas mayormente rurales y tiene una correlacion inversa con los partos institucionales. 
+	* A nivel de municipalidad, hay mucha informacion sobre las municipalidades (id, valores) faltantes lo cual se refleja en el mapa. Las zonas rurales 'criticas' no ofrecen una informacion mas detallada sobre que municipalidades requieren de mayor atencion. 
 
-A continuación, los mapas creados:
+A continuación, los mapas creados. Los departamentos con zonas indicadas en gris indican que los datos no cubrian estas zonas (NAs) y por lo tanto no se pueden representar en el mapa.
 
 
 
@@ -212,9 +213,6 @@ A continuación, los mapas creados:
 
 #### Consideraciones para Futuros Proyectos
 
-Con el objectivo de crear una visualización para informar a lideres y ciudadanos del estado de la salud en el pais con un enfoque geografico, 
-se podria mejorar este analisis creando una applicacion web que permita que el usuario investigue por su propia cuenta 
-diferentes variables y pueda ver como estos indicadores cambian por departamento y a travez del tiempo. La libreria y plataforma
-de Shiny basada en R brinda los recursos necesarios para crear una aplicacion como la mencionada.   
+Con el objectivo de crear una visualización para informar a lideres y ciudadanos del estado de la salud en el pais con un enfoque geografico, se podria mejorar este analisis creando una applicacion web que permita que el usuario investigue por su propia cuenta diferentes variables y pueda ver como estos indicadores cambian por departamento y a travez del tiempo. La libreria y plataforma de Shiny basada en R brinda los recursos necesarios para crear una aplicacion como la mencionada.   
 
 También  
