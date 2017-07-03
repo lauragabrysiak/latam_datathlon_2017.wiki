@@ -219,6 +219,8 @@ A nivel de municipalidad, hay mucha informacion sobre las municipalidades (id, v
 
 ![Var5: Razón de mortalidad materna a 42 días](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var5_dep.png)
 
+Se puede percibir que esta variable es inversamente proporcional a la variable anterior (pcrparin). 
+
 #### 5. pcrperca (9) - Porcentaje de partos por personal calificado
 
 ![Var9: Porcentaje de partos por personal calificado](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/var9_dep.png)
