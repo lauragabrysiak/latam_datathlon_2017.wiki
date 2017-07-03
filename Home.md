@@ -207,6 +207,8 @@ Como previamente mencionado, las variables fueron elegidas en base a capacidad i
 
 A continuación, los mapas creados. Los departamentos con zonas indicadas en gris indican que los datos no cubrian estas zonas (NAs) y por lo tanto no se pueden representar en el mapa.
 ![Var1: Tasa de mortalidad infantil estimada](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var1_dep_2.png)
+
+![Var1: Tasa de mortalidad infantil estimada](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var1_mun.png)
 #### Conclusiones
 
 1. Impacto positivo de la infrastructura en la mortalidad infantil y materna
