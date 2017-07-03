@@ -15,7 +15,7 @@ Empezamos por revisar los archivos de datos que fueron compartidos con nosotros 
 
 * Dataset seleccionado: [Indicadores de Salud](https://www.datos.gov.co/Salud-y-Protecci-n-Social/Indicadores-de-Salud/5q5i-ydf8)
 
-### Pre-procesamiento de Datos
+### Pre-procesamiento de Datos de Salud
 ### Herramienta
 * R: librerías 
   * readr
@@ -115,6 +115,13 @@ Notamos que no todos los indicadores tenían valores para todos los años, por l
  * Alta correlación negativa entre 'pcrrncpn' (Porcentaje de nacidos vivos con cuatro o más consultas de control prenatal) y 'ttdiesti'(Tasa de mortalidad infantil estimada), al igual que entre 'pcrrncpn y 'ttdnesti' (Tasa de mortalidad estimada en menores de 5 años)
 
 ![Table correlacion indicadores 2010](https://github.com/gralgomez/latam_datathlon_2017/blob/master/images/2010_indicador_corr_by_depto.gif)
+
+### Formateo de Datos de Salud ###
+Decidimos visualizar los datos de salud a nivel departamental, lo cual requería reformatear la tabla y aggregar los valores de los indicadores ya que cada instancia en el dataset original representa un municipi. Para esto usamos 
+
+`ind.var1.dep <- aggregate(ind.var1[,c(7)], list(ind.var1$iddepto), mean)  
+ colnames(ind.var1.dep)[1] <- 'id'  
+ ind.var1.dep$id =  ind.var1.dep$id -1`
 
 ### Datos geoespaciales (GIS) y Visualización 
 
