@@ -203,6 +203,7 @@ Como previamente mencionado, las variables fueron elegidas en base a capacidad i
 
   `#ttdiesti (1) - Tasa de mortalidad infantil estimada`
 	* La tasa de mortalidad infantil esta presente en zonas mayormente rurales y tiene una correlacion inversa con los partos institucionales. 
+
 A continuación, los mapas creados:
 
 
