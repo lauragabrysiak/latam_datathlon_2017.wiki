@@ -251,7 +251,7 @@ Para un mejor mantenimiento de datos es necesario fuentes de informacion compati
 
 #### Consideraciones para Futuros Proyectos
 
-Con el objectivo de crear una visualización para informar a líderes y ciudadanos del estado de la salud en el pais con
+Con el objetivo de crear una visualización para informar a líderes y ciudadanos del estado de la salud en el pais con
  un enfoque geográfico, se podria mejorar este análisis creando una applicación web que permita que el usuario 
 investigue por su propia cuenta diferentes variables y pueda ver cómo estos indicadores cambian por departamento y a través
  del tiempo. La librería y plataforma de Shiny basada en el lenguaje R brinda los recursos necesarios para crear
