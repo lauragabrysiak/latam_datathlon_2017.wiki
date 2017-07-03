@@ -13,7 +13,7 @@ Descripción y documentación del proceso.
 ### Adquisición de Datos
 Empezamos por revisar los archivos de datos que fueron compartidos con nosotros por los organizadores del Datathon. Llegamos al sitio web de datos abiertos del gobierno de Colombia, donde pudimos encontrar varios archivos de datos del tema de salud. Usamos la herramienta de [datos.gov.co](https://datos.gov.co/) para explorar los conjuntos de datos (datasets), y encontramos que no todos los archivos eran muy informativos. Muchos datasets no tenían información por departamento o municipio, lo cual es muy importante para nuestra propuesta. 
 
-* Dataset seleccionado: Indicadores de Salud
+* Dataset seleccionado: [Indicadores de Salud](https://www.datos.gov.co/Salud-y-Protecci-n-Social/Indicadores-de-Salud/5q5i-ydf8)
 
 ### Pre-procesamiento de Datos
 ### Herramienta
