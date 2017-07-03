@@ -222,14 +222,11 @@ investigue por su propia cuenta diferentes variables y pueda ver como estos indi
  del tiempo. La libreria y plataforma de Shiny basada en el lenguaje R brinda los recursos necesarios para crear
  una aplicacion como la mencionada.   
 
-<<<<<<< HEAD
 Para proyectos futuros, nos gustaria también analizar y visualizar los indicadores de salud contra indicadores de inversion 
 gubernamental para entender como el gobierno puede mejor distribuir fondos para mejorar la salud del pais.
 =======
 Para proyectos futuros, nos gustaria también analizar y visualizar los indicadores de salud contra indicadores de inversion gubernamental para entender como pueden mejor distribuir fondos para mejorar la salud del pais.
 
->>>>>>> f0768964af84c10c81e519d918a35100af6a3e6f
-
-#### Recomiendaciones para Datos Abiertos
+#### Recomendaciones para Datos Abiertos
 Al usar la plataforma de Datos Abiertos del gobierno Colombiano, nos impresiono mucho la inversion de recursos que han
 asignado para asegurarsen de que el país se beneficie de las oportunidades que existen en las Ciencias de Datos. Recomendariamos un enfoque mas grande el la documentacion de las fuentes de datos, explicando con mas detalle exactamente que representa cada variable, ya que fue un area donde encontramos que no teniamos toda la informacion necesaria. También es importante que al tiempo de adquirir los datos en el campo se estandarizen los nombres de los municipios y los departamentosya que existian muchas variaciones estos en el dataset original. 
