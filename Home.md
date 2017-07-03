@@ -209,3 +209,11 @@ A continuación, los mapas creados:
 
 #### Conclusiones
 
+#### Consideraciones para Futuros Proyectos
+
+Con el objectivo de crear una visualización para informar a lideres y ciudadanos del estado de la salud en el pais con un enfoque geografico, 
+se podria mejorar este analisis creando una applicacion web que permita que el usuario investigue por su propia cuenta 
+diferentes variables y pueda ver como estos indicadores cambian por departamento y a travez del tiempo. La libreria y plataforma
+de Shiny basada en R brinda los recursos necesarios para crear una aplicacion como la mencionada.   
+
+También  
