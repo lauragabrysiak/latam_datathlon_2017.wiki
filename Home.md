@@ -187,6 +187,8 @@ Los ids de los datos procedentes del OpenData no coincidían con los de los dato
 
 Como previamente mencionado, las variables fueron elegidas en base a capacidad informacional (cantidad de NA's) y categoría semántica (maternidad/fecundidad). Las variables a visualizar escogidas fueron por lo tantos las siguientes:
 
+![Variables elegidas](https://github.com/gralgomez/latam_datathlon_2017/blob/master/images/variables.gif)
+
 A continuación, los mapas creados. Los departamentos con zonas indicadas en gris indican que los datos no cubrian estas zonas (NAs) y por lo tanto no se pueden representar en el mapa.
 
 #### 1. ttdiesti (1) - Tasa de mortalidad infantil estimada
