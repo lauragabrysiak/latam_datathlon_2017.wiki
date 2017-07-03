@@ -221,7 +221,7 @@ A nivel de municipalidad, hay mucha informacion sobre las municipalidades (id, v
 
 #### 5. pcrperca (9) - Porcentaje de partos por personal calificado
 
-![Var9: Porcentaje de partos por personal calificado](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var9_dep.png)
+![Var9: Porcentaje de partos por personal calificado](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/var9_dep.png)
 
 #### 6. ttdnesti (13) - Tasa de mortalidad estimada en menores de 5 años
 
