@@ -73,8 +73,8 @@ Notamos algunas ocurrencias extrañas con relación a los departamentos, las cua
 * Diferencia de nombres: nomdepto. Por cada departamento colombiano, identificado por un 'iddepto' único, existían varias variables de 'nomdepto', ya que los nombres de los departamentos no estaban estandarizados.
 * Extranjeros: Existía un nomdepto llamado Extranjeros que no corresponde con un departamento colombiano actual.
 * Bogotá: La capital de Colombia se presentaba como un departamento en el dataset 
-* Sin Información / No Definidos: Existía un departamento 'iddepto' == 9, el cual representa datos no definidos por departamentos.
-* Colombia: Existía una variable entre departamentos que representaba los valores de indicadores por todo el país. 
+* Sin Información / No Definidos: Existía un departamento ('iddepto' = 9), el cual representa datos no definidos por departamentos.
+* Colombia: Existía una variable entre departamentos que representaba los valores de indicadores por todo el país ('iddepto = 170').  
 
 ### Exploración de indicadores
 Los indicadores encontrados en el dataset de Indicadores de Salud son los siguientes:    
