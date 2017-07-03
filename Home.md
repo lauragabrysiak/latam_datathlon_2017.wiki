@@ -203,11 +203,15 @@ A nivel de municipalidad, hay mucha informacion sobre las municipalidades (id, v
 
 ![Var2: Mortalidad materna a 42 días](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var2_dep.png)
 
+![Var2: Mortalidad materna a 42 días](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var2_mun.png)
+
 #### 3. pcrparin (4)- Porcentaje partos institucionales
 
  En el mapa se puede ver las diferencias de las zonas rurales y las urbanas. A nivel de estado no hay informacion presente para los varios departamentos (gris).
 
 ![Var4: Porcentaje partos institucionales](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var4_dep.png)
+
+![Var4: Porcentaje partos institucionales (municipal)](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var4_mun.png)
 
 #### 4. rtrmorpu (5) - Razón de mortalidad materna a 42 días
 
