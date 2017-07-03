@@ -216,4 +216,11 @@ se podria mejorar este analisis creando una applicacion web que permita que el u
 diferentes variables y pueda ver como estos indicadores cambian por departamento y a travez del tiempo. La libreria y plataforma
 de Shiny basada en R brinda los recursos necesarios para crear una aplicacion como la mencionada.   
 
-También  
+Para proyectos futuros, nos gustaria también analizar y visualizar los indicadores de salud contra indicadores de inversion 
+gubernamental para entender como pueden mejor distribuir fondos para mejorar la salud del pais.
+
+#### Recomiendaciones para Datos Abiertos
+Al usar la plataforma de Datos Abiertos del gobierno Colombiano, nos impresiono mucho la inversion de recursos que han
+asignado para asegurarsen de que el pais se beneficie de las oportunidades que existen en las Ciencias de Datos. Recomendariamos 
+un enfoque mas grande el la documentacion de las fuentes de datos y que exactamente representa cada variable, ya que fue un 
+area donde tuvimos que usar nuesto mejor sentido.   
