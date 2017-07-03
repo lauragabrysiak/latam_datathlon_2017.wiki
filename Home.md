@@ -188,6 +188,7 @@ Los ids de los datos procedentes del OpenData no coincidían con los de los dato
 Como previamente mencionado, las variables fueron elegidas en base a capacidad informacional (cantidad de NA's) y categoría semántica (maternidad/fecundidad). Las variables a visualizar escogidas fueron por lo tantos las siguientes:
 
 `  #pcrparin (4)- Porcentaje partos institucionales`
+     * En el mapa se puede ver las diferencias de las zonas rurales y las urbanas. A nivel de estado no hay informacion presente para los varios departamentos (gris).
 
   `#ttdnesti (13) - Tasa de mortalidad estimada en menores de 5 años`
 
