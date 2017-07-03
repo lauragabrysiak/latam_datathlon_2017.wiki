@@ -69,10 +69,10 @@ Decidimos que aunque no existían muchos valores ausentes para el 'consecutivo' 
 ### Exploración de departamentos
 Notamos algunas ocurrencias extrañas con relación a los departamentos, las cuales exploramos  a continuación.
 * Diferencia de nombres: nomdepto. Por cada departamento colombiano, identificado por un 'iddepto' único, existían varias variables de 'nomdepto', ya que los nombres de los departamentos no estaban estandarizados.
-* Extranjeros: existia un nomdepto llamado Extranjeros que no corresponde con un departamento colombiano actual.
+* Extranjeros: Existía un nomdepto llamado Extranjeros que no corresponde con un departamento colombiano actual.
 * Bogotá: La capital de Colombia se presentaba como un departamento en el dataset 
-* Sin Informacion / No Definidos: Existia un departamento 'iddepto' == 9, el cual representa datos no definidos por departamentos.
-* Colombia: existia una variable entre departamentos que representaba los valores de indicadores por todo el pais. 
+* Sin Información / No Definidos: Existía un departamento 'iddepto' == 9, el cual representa datos no definidos por departamentos.
+* Colombia: Existía una variable entre departamentos que representaba los valores de indicadores por todo el país. 
 
 ### Exploración de indicadores
 Los indicadores encontrados en el dataset de Indicadores de Salud son los siguientes:    
@@ -97,7 +97,7 @@ Los indicadores encontrados en el dataset de Indicadores de Salud son los siguie
    * pgeembar: Porcentaje de mujeres de 15 a 19 años alguna vez embarazadas (ya son madres o están embarazadas por primera vez)  
    * paemetmo: Porcentaje de mujeres con uso actual de métodos modernos
 
-Agrupamos los indicadores en cuatro categorias:
+Agrupamos los indicadores en cuatro categorías:
 1. Infantil
 2. Maternidad/Fecundidad
 3. Nutrición
@@ -105,7 +105,7 @@ Agrupamos los indicadores en cuatro categorias:
 
 ![Tabla Indicadores Categorias](https://github.com/gralgomez/latam_datathlon_2017/blob/master/images/Indicadores_descripcion.gif)
 
-Notamos que no todos los indicadores tenian valores para todos los años, por lo cual decidimos usar solo los indicadores con los cuales podriamos comparar valores a travez de los años. 
+Notamos que no todos los indicadores tenían valores para todos los años, por lo cual decidimos usar solo los indicadores con los cuales podríamos comparar valores a través de los años. 
 
 ### Exploración de relación entre indicadores
  * Alta correlación negativa entre 'ttdiesti' (Tasa de mortalidad infantil estimada) y 'pcrparin' (Porcentaje partos institucionales)
@@ -116,31 +116,31 @@ Notamos que no todos los indicadores tenian valores para todos los años, por lo
 
 ### Datos geoespaciales (GIS) y Visualización 
 
-Para visualizar los datos en un formato geografico utilizamos los datos en formato '.shp' (shapefile) del GADM. [GADM](http://www.gadm.org/) es una base de datos espacial con mapas administrativos de todos los paises del mundo. Nos brinda los datos necesarios para visualizar el mapa de Colombia, y los departamentos. Los pasos que seguimos fueron:
+Para visualizar los datos en un formato geográfico utilizamos los datos en formato '.shp' (shapefile) del GADM. [GADM](http://www.gadm.org/) es una base de datos espacial con mapas administrativos de todos los países del mundo. Nos brinda los datos necesarios para visualizar el mapa de Colombia, y los departamentos. Los pasos que seguimos fueron:
 
-1. Obtencion de los datos geo-espaciales (Fuente: GADM)
-2. Lectura de los datos y creacion de los mapas
-3. Integracion de los mapas con base de datos. (Valores a visualizar)
+1. Obtención de los datos geo-espaciales (Fuente: GADM)
+2. Lectura de los datos y creación de los mapas
+3. Integración de los mapas con base de datos. (Valores a visualizar)
 
-#### Obtencion de los datos geo-espaciales (Fuente: GADM)
-Los datos pueden ser adquiridos en el portal de GADM y ser descargados en diversos formatos (ESRI, shp, etc). EL formato seleccionado para este projecto es el 'shapefile'(.shp).
+#### Obtención de los datos geo-espaciales (Fuente: GADM)
+Los datos pueden ser adquiridos en el portal de GADM y ser descargados en diversos formatos (ESRI, shp, etc.). EL formato seleccionado para este proyecto es el 'shapefile'(.shp).
 
-#### Lectura de los datos y creacion de los mapas
-Los datos .shp pueden ser integrados a R con la libreria 'sp'. Ademas de leer los datos con las coordinadas, un mapa se crea con el comando `fortify`:
+#### Lectura de los datos y creación de los mapas
+Los datos .shp pueden ser integrados a R con la librería 'sp'. Además de leer los datos con las coordenadas, un mapa se crea con el comando `fortify`:
 
 `COL.m.data <- readShapeSpatial('~/GitHub/latam_datathlon_2017/../COL_adm2.shp')`
 
 `COL.m.coord <- fortify(COL.m.data)`
 
-El mapa creado se utilizara como base para luego visualizar los valores calculados.
+El mapa creado se utilizará como base para luego visualizar los valores calculados.
 
-#### Integracion de los mapas con base de datos. (Valores a visualizar)
+#### Integración de los mapas con base de datos. (Valores a visualizar)
 
-Luego del proceso de limpieza de datos y de calcular los valores relevantes para este proyecto, estos se pueden integrar con el mapa con el comando `merge`. El comando merge necesita un primary key/index para integrar los dos datos. En este caso, adaptamos el codigo de departamento y de municipalidad al estandard de GADM. Este procedimiento sera descrito en la proxima seccion. 
+Luego del proceso de limpieza de datos y de calcular los valores relevantes para este proyecto, estos se pueden integrar con el mapa con el comando `merge`. El comando merge necesita un primary key/index para integrar los dos datos. En este caso, adaptamos el código de departamento y de municipalidad al estándar de GADM. Este procedimiento será descrito en la próxima sección. 
 
 `COL.map <- merge(COL.m.coord, variable, by = 'id')`
 
-Al integrar los valores con el mapa base, podemos utilizar la libreria `ggplot2` para visualizar los datos. Antes de visualizar las variables seleccionadas visualizamos la poblacion de Colombia de 2010 como variable de control:
+Al integrar los valores con el mapa base, podemos utilizar la librería `ggplot2` para visualizar los datos. Antes de visualizar las variables seleccionadas visualizamos la población de Colombia de 2010 como variable de control:
 
 `mapColDep <- ggplot() +`
   `geom_polygon(data = COL.map,`
@@ -159,15 +159,15 @@ Al integrar los valores con el mapa base, podemos utilizar la libreria `ggplot2`
   `scale_y_continuous(limits=c(-5,13)  )`
 
 
-Como es de esperar el departamento con mayor poblacion es el de Cundinamarca/Bogotá:
+Como es de esperar el departamento con mayor población es el de Cundinamarca/Bogotá:
 
 ![Poblacion de Colombia 2010](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Pop_dep.png)
 
-La poblacion puede ser representada en numero total o como razon (ratio). A continuacion procederemos a explicar el proceso de integracion de datos y estandardizacion del id de departamento y municipalidad.
+La población puede ser representada en número total o como proporción (ratio). A continuacion procederemos a explicar el proceso de integracion de datos y estandardizacion del id de departamento y municipalidad.
 
-#### Normalizacion de los IDs
+#### Normalización de los Identificadores (IDs)
 
-Los ids de los datos procedentes del OpenData no coincidian con los de los datos geograficos de GADM por lo que una normalizacion de datos era requerida en este caso. Decidimos adaptarnos al formato de GADM ya que los archivos geograficos se regian por este estandard. Para normalizar los ids decidimos utilizar el nombre de los departamentos/municipios. Utilizando tecnicas de Text Mining (Expresiones regulares) normalizamos los datos textuales de las dos fuentes de datos (OpenData y GADM) para crear una tabla de referencia. Para ello utilizamos las librerias `stringr` y `stringi` para convertir todos los nombres a minuscula y normalizar nombres alternativos de algunos departamento p.e: _n.santander / norte de santander /_ o _s.andres / san andres / san andres y providencia_. Otra dificultad estaba constituida por caracteristicas linguisticas del castellano p.e tildes. Para ello formateamos todo el texto de _UTF-8_ a _Latin-ASCII _. Otras normalizaciones fueron todo _indefinido | sin valor  --> NA_ . Ademas separamos los valores que eran a nivel nacional (Colombia, id = 170). 
+Los ids de los datos procedentes del OpenData no coincidían con los de los datos geográficos de GADM por lo que una normalización de datos era requerida en este caso. Decidimos adaptarnos al formato de GADM ya que los archivos geográficos se regían por este estándar. Para normalizar los ids decidimos utilizar el nombre de los departamentos/municipios. Utilizando técnicas de minería de texto (Text Mining) (Expresiones regulares Para ello utilizamos las librerias stringr y stringi para convertir todos los nombres a minuscula y normalizar nombres alternativos de algunos departamentos, por ejemplo: n.santander / norte de santander / o s.andres / san andres / san andres y providencia.) normalizamos los datos textuales de las dos fuentes de datos (OpenData y GADM) para crear una tabla de referencia. Otra dificultad estaba constituida por características lingüísticas del castellano por ejemplo: tildes. Para ello formateamos todo el texto de UTF-8 a _Latin-ASCII _. Otras normalizaciones fueron todo indefinido | sin valor --> NA . Ademas separamos los valores que eran a nivel nacional (Colombia, id = 170). 
 
 `ind$nommpio <- tolower(ind$nommpio); `
 `ind$nommpio <- stringi::stri_trans_general(ind$nommpio, 'Latin-ASCII')`
