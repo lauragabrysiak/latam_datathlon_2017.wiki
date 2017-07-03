@@ -209,6 +209,8 @@ A continuación, los mapas creados. Los departamentos con zonas indicadas en gri
 ![Var1: Tasa de mortalidad infantil estimada](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var1_dep_2.png)
 
 ![Var1: Tasa de mortalidad infantil estimada](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var1_mun.png)
+
+
 #### Conclusiones
 
 1. Impacto positivo de la infrastructura en la mortalidad infantil y materna
@@ -224,8 +226,6 @@ investigue por su propia cuenta diferentes variables y pueda ver como estos indi
 
 Para proyectos futuros, nos gustaria también analizar y visualizar los indicadores de salud contra indicadores de inversion 
 gubernamental para entender como el gobierno puede mejor distribuir fondos para mejorar la salud del pais.
-=======
-Para proyectos futuros, nos gustaria también analizar y visualizar los indicadores de salud contra indicadores de inversion gubernamental para entender como pueden mejor distribuir fondos para mejorar la salud del pais.
 
 #### Recomendaciones para Datos Abiertos
 Al usar la plataforma de Datos Abiertos del gobierno Colombiano, nos impresiono mucho la inversion de recursos que han
