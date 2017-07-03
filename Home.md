@@ -207,16 +207,17 @@ Como previamente mencionado, las variables fueron elegidas en base a capacidad i
 
 A continuación, los mapas creados. Los departamentos con zonas indicadas en gris indican que los datos no cubrian estas zonas (NAs) y por lo tanto no se pueden representar en el mapa.
 
-
-
 #### Conclusiones
+
+1. Impacto positivo de la infrastructura en la mortalidad infantil y materna
+2. Necesidad de un mejor mantenimiento de datos compatibles con bases de datos estandard p.e Banco Mundial. Esto hace posible el aumento y complementacion de las base de datos local con otras fuentes de informacion.
 
 #### Consideraciones para Futuros Proyectos
 
 Con el objectivo de crear una visualización para informar a lideres y ciudadanos del estado de la salud en el pais con un enfoque geografico, se podria mejorar este analisis creando una applicacion web que permita que el usuario investigue por su propia cuenta diferentes variables y pueda ver como estos indicadores cambian por departamento y a travez del tiempo. La libreria y plataforma de Shiny basada en R brinda los recursos necesarios para crear una aplicacion como la mencionada.   
 
-Para proyectos futuros, nos gustaria también analizar y visualizar los indicadores de salud contra indicadores de inversion 
-gubernamental para entender como pueden mejor distribuir fondos para mejorar la salud del pais.
+Para proyectos futuros, nos gustaria también analizar y visualizar los indicadores de salud contra indicadores de inversion gubernamental para entender como pueden mejor distribuir fondos para mejorar la salud del pais.
+
 
 #### Recomiendaciones para Datos Abiertos
 Al usar la plataforma de Datos Abiertos del gobierno Colombiano, nos impresiono mucho la inversion de recursos que han
