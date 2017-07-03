@@ -213,13 +213,19 @@ A continuación, los mapas creados. Los departamentos con zonas indicadas en gri
 
 #### Consideraciones para Futuros Proyectos
 
-Con el objectivo de crear una visualización para informar a lideres y ciudadanos del estado de la salud en el pais con un enfoque geografico, se podria mejorar este analisis creando una applicacion web que permita que el usuario investigue por su propia cuenta diferentes variables y pueda ver como estos indicadores cambian por departamento y a travez del tiempo. La libreria y plataforma de Shiny basada en R brinda los recursos necesarios para crear una aplicacion como la mencionada.   
+Con el objectivo de crear una visualización para informar a lideres y ciudadanos del estado de la salud en el pais con
+ un enfoque geografico, se podria mejorar este analisis creando una applicacion web que permita que el usuario 
+investigue por su propia cuenta diferentes variables y pueda ver como estos indicadores cambian por departamento y através
+ del tiempo. La libreria y plataforma de Shiny basada en el lenguaje R brinda los recursos necesarios para crear
+ una aplicacion como la mencionada.   
 
 Para proyectos futuros, nos gustaria también analizar y visualizar los indicadores de salud contra indicadores de inversion 
-gubernamental para entender como pueden mejor distribuir fondos para mejorar la salud del pais.
+gubernamental para entender como el gobierno puede mejor distribuir fondos para mejorar la salud del pais.
 
 #### Recomiendaciones para Datos Abiertos
 Al usar la plataforma de Datos Abiertos del gobierno Colombiano, nos impresiono mucho la inversion de recursos que han
-asignado para asegurarsen de que el pais se beneficie de las oportunidades que existen en las Ciencias de Datos. Recomendariamos 
-un enfoque mas grande el la documentacion de las fuentes de datos y que exactamente representa cada variable, ya que fue un 
-area donde tuvimos que usar nuesto mejor sentido.   
+asignado para asegurarsen de que el país se beneficie de las oportunidades que existen en las Ciencias de Datos. Recomendariamos i
+un enfoque mas grande el la documentacion de las fuentes de datos, explicando con mas detalle exactamente que
+ representa cada variable, ya que fue un area donde encontramos que no teniamos toda la informacion necesaria. También es 
+importante que al tiempo de adquirir los datos en el campo se estandarizen los nombres de los municipios y los departamentos
+ya que existian muchas variaciones estos en el dataset original. 
