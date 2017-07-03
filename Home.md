@@ -195,23 +195,29 @@ A continuación, los mapas creados. Los departamentos con zonas indicadas en gri
 
 ![Var1: Tasa de mortalidad infantil estimada](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var1_mun.png)
 
-* La tasa de mortalidad infantil esta presente en zonas mayormente rurales y tiene una correlacion inversa con los partos institucionales. 
-	* A nivel de municipalidad, hay mucha informacion sobre las municipalidades (id, valores) faltantes lo cual se refleja en el mapa. Las zonas rurales 'criticas' no ofrecen una informacion mas detallada sobre que municipalidades requieren de mayor atencion. 
+La tasa de mortalidad infantil esta presente en zonas mayormente rurales y tiene una correlacion inversa con los partos institucionales. 
+
+A nivel de municipalidad, hay mucha informacion sobre las municipalidades (id, valores) faltantes lo cual se refleja en el mapa. Las zonas rurales 'criticas' no ofrecen una informacion mas detallada sobre que municipalidades requieren de mayor atencion. 
+
+#### ctrmormt (2) - Mortalidad materna a 42 días
 
   `#ctrmormt (2) - Mortalidad materna a 42 días`
 
 ![Var2: Mortalidad materna a 42 días](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var2_dep.png)
 
-`  #pcrparin (4)- Porcentaje partos institucionales`
-     * En el mapa se puede ver las diferencias de las zonas rurales y las urbanas. A nivel de estado no hay informacion presente para los varios departamentos (gris).
+#### pcrparin (4)- Porcentaje partos institucionales
+
+ En el mapa se puede ver las diferencias de las zonas rurales y las urbanas. A nivel de estado no hay informacion presente para los varios departamentos (gris).
 
 ![Var4: Porcentaje partos institucionales](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var4_dep.png)
 
-  `#rtrmorpu (5) - Razón de mortalidad materna a 42 días`
+#### rtrmorpu (5) - Razón de mortalidad materna a 42 días
 
 ![Var5: Razón de mortalidad materna a 42 días](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var5_dep.png)
 
- `#pcrperca (9) - Porcentaje de partos por personal calificado`
+#### pcrperca (9) - Porcentaje de partos por personal calificado
+
+![Var9: Porcentaje de partos por personal calificado](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var9_dep.png)
 
   `#ttdnesti (13) - Tasa de mortalidad estimada en menores de 5 años`
 
