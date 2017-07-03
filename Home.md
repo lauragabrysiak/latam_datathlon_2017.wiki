@@ -229,7 +229,7 @@ A nivel de municipalidad, hay mucha informacion sobre las municipalidades (id, v
 
 #### 7. pcrrncpn (15) - Porcentaje de nacidos vivos con cuatro o más consultas
 
-![Var15: Porcentaje de nacidos vivos con cuatro o más consultas](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var13_dep.png)
+![Var15: Porcentaje de nacidos vivos con cuatro o más consultas](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var15_dep.png)
 
 #### 8. cgrnacim (16) - Número anual de nacimientos
 
