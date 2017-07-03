@@ -119,9 +119,11 @@ Notamos que no todos los indicadores tenían valores para todos los años, por l
 ### Formateo de Datos de Salud ###
 Decidimos visualizar los datos de salud a nivel departamental, lo cual requería reformatear la tabla y aggregar los valores de los indicadores a nivel del 'iddepto' ya que cada instancia en el dataset original representa un municipio. Para esto usamos la el siguiente codigo, aggregando con el promedio del valor del indicador para todos los municipios formando parte del departamento. 
 
-`ind.var1.dep <- aggregate(ind.var1[,c(7)], list(ind.var1$iddepto), mean)  
- colnames(ind.var1.dep)[1] <- 'id'  
- ind.var1.dep$id =  ind.var1.dep$id -1`
+`ind.var1.dep <- aggregate(ind.var1[,c(7)], list(ind.var1$iddepto), mean)`  
+ 
+`colnames(ind.var1.dep)[1] <- 'id'`  
+
+`ind.var1.dep$id =  ind.var1.dep$id -1`
 
 ### Datos geoespaciales (GIS) y Visualización 
 
@@ -176,7 +178,7 @@ La población puede ser representada en número total o como proporción (ratio)
 
 #### Normalización de los Identificadores (IDs)
 
-Los ids de los datos procedentes del OpenData no coincidían con los de los datos geográficos de GADM por lo que una normalización de datos era requerida en este caso. Decidimos adaptarnos al formato de GADM ya que los archivos geográficos se regían por este estándar. Para normalizar los ids decidimos utilizar el nombre de los departamentos/municipios. Utilizando técnicas de minería de texto (Text Mining) (Expresiones regulares Para ello utilizamos las librerias stringr y stringi para convertir todos los nombres a minuscula y normalizar nombres alternativos de algunos departamentos, por ejemplo: *n.santander / norte de santander / o s.andres / san andres / san andres y providencia* .) normalizamos los datos textuales de las dos fuentes de datos (OpenData y GADM) para crear una tabla de referencia. Otra dificultad estaba constituida por características lingüísticas del castellano por ejemplo: tildes. Para ello formateamos todo el texto de UTF-8 a _Latin-ASCII _. Otras normalizaciones fueron todo *indefinido | sin valor --> NA*. Ademas separamos los valores que eran a nivel nacional (Colombia, id = 170). 
+Los ids de los datos procedentes del OpenData no coincidían con los de los datos geográficos de GADM por lo que una normalización de datos era requerida en este caso. Decidimos adaptarnos al formato de GADM ya que los archivos geográficos se regían por este estándar. Para normalizar los ids decidimos utilizar el nombre de los departamentos/municipios. Utilizando técnicas de minería de texto (Text Mining) (Expresiones regulares) Para ello utilizamos las librerias stringr y stringi para convertir todos los nombres a minuscula y normalizar nombres alternativos de algunos departamentos, por ejemplo: *n.santander / norte de santander / o s.andres / san andres / san andres y providencia* .) normalizamos los datos textuales de las dos fuentes de datos (OpenData y GADM) para crear una tabla de referencia. Otra dificultad estaba constituida por características lingüísticas del castellano por ejemplo: tildes. Para ello formateamos todo el texto de UTF-8 a _Latin-ASCII _. Otras normalizaciones fueron todo *indefinido | sin valor --> NA*. Ademas separamos los valores que eran a nivel nacional (Colombia, id = 170). 
 
 `ind$nommpio <- tolower(ind$nommpio); `
 `ind$nommpio <- stringi::stri_trans_general(ind$nommpio, 'Latin-ASCII')`
