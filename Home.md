@@ -172,9 +172,9 @@ Los ids de los datos procedentes del OpenData no coincidían con los de los dato
 `ind$nommpio <- tolower(ind$nommpio); `
 `ind$nommpio <- stringi::stri_trans_general(ind$nommpio, 'Latin-ASCII')`
 
-#### Visualizacion 
+#### Visualización
 
-Comp previamente mencionado, las variables fueron elegidas en base a capacidad informacional (cantidad de NA's) y categoria semantica (maternidad/fecundidad). Las variables a visualizar escogidas fueron por lo tantos las siguientes:
+Como previamente mencionado, las variables fueron elegidas en base a capacidad informacional (cantidad de NA's) y categoría semántica (maternidad/fecundidad). Las variables a visualizar escogidas fueron por lo tantos las siguientes:
 
 `  #pcrparin (4)- Porcentaje partos institucionales`
 
@@ -192,7 +192,7 @@ Comp previamente mencionado, las variables fueron elegidas en base a capacidad i
 
   `#ttdiesti (1) - Tasa de mortalidad infantil estimada`
 	
-A continuacion los mapas creados:
+A continuación, los mapas creados:
 
 
 
