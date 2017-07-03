@@ -251,21 +251,14 @@ Para un mejor mantenimiento de datos es necesario fuentes de informacion compati
 
 #### Consideraciones para Futuros Proyectos
 
-<<<<<<< HEAD
 Con el objectivo de crear una visualización para informar a líderes y ciudadanos del estado de la salud en el pais con
  un enfoque geográfico, se podria mejorar este análisis creando una applicación web que permita que el usuario 
 investigue por su propia cuenta diferentes variables y pueda ver cómo estos indicadores cambian por departamento y a través
  del tiempo. La librería y plataforma de Shiny basada en el lenguaje R brinda los recursos necesarios para crear
- una aplicacion como la mencionada.   
+ una aplicación como la mencionada.   
 
 Para proyectos futuros, nos gustaría también analizar y visualizar los indicadores de salud contra indicadores de inversión 
 gubernamental para entender como el gobierno puede mejor distribuir fondos para mejorar la salud del pais.  
-=======
-Con el objectivo de crear una visualización para informar a lideres y ciudadanos del estado de la salud en el pais con un enfoque geografico, se podria mejorar este analisis creando una applicacion web que permita que el usuario 
-investigue por su propia cuenta diferentes variables y pueda ver como estos indicadores cambian por departamento y através del tiempo. La libreria y plataforma de Shiny basada en el lenguaje R brinda los recursos necesarios para crear una aplicacion como la mencionada.   
-
-Para proyectos futuros, nos gustaria también analizar y visualizar los indicadores de salud contra indicadores de inversion gubernamental para entender como el gobierno puede mejor distribuir fondos para mejorar la salud del pais.
->>>>>>> cdf728a19c5862c54575680db6465b2d92b988ff
 
 #### Recomendaciones para Datos Abiertos
 
