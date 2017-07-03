@@ -187,41 +187,41 @@ Los ids de los datos procedentes del OpenData no coincidían con los de los dato
 
 Como previamente mencionado, las variables fueron elegidas en base a capacidad informacional (cantidad de NA's) y categoría semántica (maternidad/fecundidad). Las variables a visualizar escogidas fueron por lo tantos las siguientes:
 
-`  #pcrparin (4)- Porcentaje partos institucionales`
-     * En el mapa se puede ver las diferencias de las zonas rurales y las urbanas. A nivel de estado no hay informacion presente para los varios departamentos (gris).
-
-  `#ttdnesti (13) - Tasa de mortalidad estimada en menores de 5 años`
-
-  `#cgrnacim (16) - Número anual de nacimientos`
-
-  `#ctrmormt (2) - Mortalidad materna a 42 días`
-
-  `#pcrperca (9) - Porcentaje de partos por personal calificado`
-
-  `#pcrrncpn (15) - Porcentaje de nacidos vivos con cuatro o más consultas`
-
-  `#rtrmorpu (5) - Razón de mortalidad materna a 42 días`
-
-  `#ttdiesti (1) - Tasa de mortalidad infantil estimada`
-	* La tasa de mortalidad infantil esta presente en zonas mayormente rurales y tiene una correlacion inversa con los partos institucionales. 
-	* A nivel de municipalidad, hay mucha informacion sobre las municipalidades (id, valores) faltantes lo cual se refleja en el mapa. Las zonas rurales 'criticas' no ofrecen una informacion mas detallada sobre que municipalidades requieren de mayor atencion. 
-
-
 A continuación, los mapas creados. Los departamentos con zonas indicadas en gris indican que los datos no cubrian estas zonas (NAs) y por lo tanto no se pueden representar en el mapa.
+
+`#ttdiesti (1) - Tasa de mortalidad infantil estimada`
 
 ![Var1: Tasa de mortalidad infantil estimada](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var1_dep_2.png)
 
 ![Var1: Tasa de mortalidad infantil estimada](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var1_mun.png)
 
+* La tasa de mortalidad infantil esta presente en zonas mayormente rurales y tiene una correlacion inversa con los partos institucionales. 
+	* A nivel de municipalidad, hay mucha informacion sobre las municipalidades (id, valores) faltantes lo cual se refleja en el mapa. Las zonas rurales 'criticas' no ofrecen una informacion mas detallada sobre que municipalidades requieren de mayor atencion. 
+
+  `#ctrmormt (2) - Mortalidad materna a 42 días`
+
 ![Var2: Mortalidad materna a 42 días](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var2_dep.png)
+
+`  #pcrparin (4)- Porcentaje partos institucionales`
+     * En el mapa se puede ver las diferencias de las zonas rurales y las urbanas. A nivel de estado no hay informacion presente para los varios departamentos (gris).
 
 ![Var4: Porcentaje partos institucionales](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var4_dep.png)
 
+  `#rtrmorpu (5) - Razón de mortalidad materna a 42 días`
+
 ![Var5: Razón de mortalidad materna a 42 días](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var5_dep.png)
+
+ `#pcrperca (9) - Porcentaje de partos por personal calificado`
+
+  `#ttdnesti (13) - Tasa de mortalidad estimada en menores de 5 años`
 
 ![Var13: Tasa de mortalidad estimada en menores de 5 años](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var13_dep.png)
 
+  `#pcrrncpn (15) - Porcentaje de nacidos vivos con cuatro o más consultas`
+
 ![Var15: Porcentaje de nacidos vivos con cuatro o más consultas](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var13_dep.png)
+
+  `#cgrnacim (16) - Número anual de nacimientos`
 
 ![Var16: Número anual de nacimientos](https://github.com/gralgomez/latam_datathlon_2017/blob/master/R/Var16_dep.png)
 
