@@ -266,3 +266,6 @@ Al usar la plataforma de Datos Abiertos del gobierno colombiano, nos impresiono 
 asignado para asegurarse de que el país se beneficie de las oportunidades que existen en las Ciencias de Datos. Recomendaríamos un enfoque
  más grande el la documentación de las fuentes de datos, explicando con más detalle exactamente que representa cada variable,
  ya que fue un área donde encontramos que no teníamos toda la información necesaria. También es importante que al tiempo de adquirir los datos en el campo se estandaricen los nombres de los municipios y los departamentos ya que existian muchas variaciones de estos en el dataset original. 
+
+Links:
+https://www.analyticsvidhya.com/blog/2015/12/complete-tutorial-time-series-modeling/
